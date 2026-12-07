@@ -1,21 +1,21 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the flatpak-kcm package.
 #
-# SPDX-FileCopyrightText: 2023, 2024 A S Alam <aalam@satluj.org>
+# SPDX-FileCopyrightText: 2023-2024, 2026 A S Alam <aalam@satluj.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: flatpak-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-15 09:24+0000\n"
-"PO-Revision-Date: 2024-01-28 15:17-0600\n"
-"Last-Translator: A S Alam <aalam@punlinux.org>\n"
-"Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2026-12-06 11:36-0500\n"
+"Last-Translator: A S Alam <aman@punlinux.org>\n"
+"Language-Team: pa\n"
 "Language: pa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 23.08.4\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: autotests/flatpakpermissiontest.cpp:615
 #: autotests/flatpakpermissiontest.cpp:821 flatpakpermission.cpp:404
@@ -62,34 +62,29 @@ msgid "create"
 msgstr "ਬਣਾਓ"
 
 #: flatpakpermission.cpp:823
-#, fuzzy, kde-format
-#| msgid "Internet Connection"
+#, kde-format
 msgid "Internet connection"
 msgstr "ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ"
 
 #: flatpakpermission.cpp:824
-#, fuzzy, kde-format
-#| msgid "Inter-process Communication"
+#, kde-format
 msgid "Inter-process communication"
 msgstr "ਅੰਤਰ-ਪਰੋਸੈਸ ਸੰਚਾਰ"
 
 #: flatpakpermission.cpp:830
-#, fuzzy, kde-format
-#| msgid "X11 Windowing System"
+#, kde-format
 msgid "X11 windowing system"
 msgstr "X11 ਵਿੰਡੋਇੰਗ ਸਿਸਟਮ"
 
 #: flatpakpermission.cpp:831
-#, fuzzy, kde-format
-#| msgid "Wayland Windowing System"
+#, kde-format
 msgid "Wayland windowing system"
 msgstr "ਵੇਅਲੈਂਡ ਵਿੰਡੋਇੰਗ ਸਿਸਟਮ"
 
 #: flatpakpermission.cpp:832
-#, fuzzy, kde-format
-#| msgid "X11 Windowing System"
+#, kde-format
 msgid "Fallback to X11 windowing system"
-msgstr "X11 ਵਿੰਡੋਇੰਗ ਸਿਸਟਮ"
+msgstr "ਵਾਪਸ X11 ਵਿੰਡੋਇੰਗ ਸਿਸਟਮ ਉੱਤੇ"
 
 #: flatpakpermission.cpp:833
 #, kde-format
@@ -97,44 +92,37 @@ msgid "Pulseaudio sound server"
 msgstr ""
 
 #: flatpakpermission.cpp:834
-#, fuzzy, kde-format
-#| msgid "Session Bus Access"
+#, kde-format
 msgid "Session bus access"
 msgstr "ਸ਼ੈਸ਼ਨ ਬੱਸ ਪਹੁੰਚ"
 
 #: flatpakpermission.cpp:835
-#, fuzzy, kde-format
-#| msgid "System Bus Access"
+#, kde-format
 msgid "System bus access"
 msgstr "ਸਿਸਟਮ ਬੱਸ ਪਹੁੰਚ"
 
 #: flatpakpermission.cpp:836
-#, fuzzy, kde-format
-#| msgid "Remote Login Access"
+#, kde-format
 msgid "Remote login access"
 msgstr "ਰਿਮੋਟ ਲਾਗਇਨ ਪਹੁੰਚ"
 
 #: flatpakpermission.cpp:837
-#, fuzzy, kde-format
-#| msgid "Smart Card Access"
+#, kde-format
 msgid "Smart card access"
 msgstr "ਸਮਾਰਟ ਕਾਰਡ ਪਹੁੰਚ"
 
 #: flatpakpermission.cpp:838
-#, fuzzy, kde-format
-#| msgid "Filesystem Access"
+#, kde-format
 msgid "Print system access"
 msgstr "ਫ਼ਾਇਲ-ਸਿਸਟਮ ਪਹੁੰਚ"
 
 #: flatpakpermission.cpp:844
-#, fuzzy, kde-format
-#| msgid "Kernel-based Virtual Machine Access"
+#, kde-format
 msgid "Kernel-based Virtual Machine access"
 msgstr "ਕਰਨਲ ਅਧਾਰਿਤ ਵਰਚੁਅਲ ਮਸ਼ੀਨ ਪਹੁੰਚ"
 
 #: flatpakpermission.cpp:845
-#, fuzzy, kde-format
-#| msgid "Direct Graphic Rendering"
+#, kde-format
 msgid "Direct graphic rendering"
 msgstr "ਸਿੱਧੀ ਗਰਾਫਿਕ ਰੈਂਡਰਿੰਗ"
 
@@ -144,8 +132,7 @@ msgid "Host dev/shm"
 msgstr ""
 
 #: flatpakpermission.cpp:847
-#, fuzzy, kde-format
-#| msgid "Device Access"
+#, kde-format
 msgid "Device access"
 msgstr "ਡਿਵਾਈਸ ਪਹੁੰਚ"
 
@@ -175,14 +162,12 @@ msgid "Share dev/shm across all instances of an app per user ID"
 msgstr ""
 
 #: flatpakpermission.cpp:917
-#, fuzzy, kde-format
-#| msgid "All User Files"
+#, kde-format
 msgid "All user files"
 msgstr "ਸਭ ਵਰਤੋਂਕਾਰ ਫ਼ਾਇਲਾਂ"
 
 #: flatpakpermission.cpp:918
-#, fuzzy, kde-format
-#| msgid "All System Files"
+#, kde-format
 msgid "All system files"
 msgstr "ਸਭ ਸਿਸਟਮ ਫ਼ਾਇਲਾਂ"
 
@@ -192,8 +177,7 @@ msgid "All system libraries, executables and binaries"
 msgstr ""
 
 #: flatpakpermission.cpp:920
-#, fuzzy, kde-format
-#| msgid "All System Configurations"
+#, kde-format
 msgid "All system configurations"
 msgstr "ਸਭ ਸਿਸਟਮ ਸੰਰਚਨਾਵਾਂ"
 
@@ -283,25 +267,25 @@ msgstr ""
 #, kde-format
 msgctxt "Part of a list of things"
 msgid "Keyboard"
-msgstr ""
+msgstr "ਕੀਬੋਰਡ"
 
 #: restoredatamodel.cpp:165 restoredatamodel.cpp:271
 #, kde-format
 msgctxt "Part of a list of things"
 msgid "Mouse"
-msgstr ""
+msgstr "ਮਾਊਸ"
 
 #: restoredatamodel.cpp:168 restoredatamodel.cpp:274
 #, kde-format
 msgctxt "Part of a list of things"
 msgid "Touchscreen"
-msgstr ""
+msgstr "ਟੱਚ-ਸਕਰੀਨ"
 
 #: restoredatamodel.cpp:171
 #, kde-format
 msgctxt "%1 is a list of things formed from above"
 msgid "Control %1"
-msgstr ""
+msgstr "ਕੰਟਰੋਲ %1"
 
 #: restoredatamodel.cpp:210
 #, kde-format
@@ -317,7 +301,7 @@ msgstr ""
 #: restoredatamodel.cpp:224
 #, kde-format
 msgid "Virtual Screen"
-msgstr ""
+msgstr "ਵਰਚੁਅਲ ਸਕਰੀਨ"
 
 #: restoredatamodel.cpp:228
 #, kde-format
@@ -354,8 +338,7 @@ msgid "Value:"
 msgstr "ਮੁੱਲ:"
 
 #: ui/ApplyOrDiscardDialog.qml:21
-#, fuzzy, kde-format
-#| msgid "Apply Permissions"
+#, kde-format
 msgctxt "@title:window"
 msgid "Apply Permissions"
 msgstr "ਇਜਾਜ਼ਤਾਂ ਲਾਗੂ ਕਰੋ"
@@ -372,40 +355,37 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window %1 is the name of the application"
 msgid "%1 – Flatpak Settings"
-msgstr ""
+msgstr "%1 – ਫਲੈਟਪੈਕ ਸੈਟਿੰਗਾਂ"
 
 #: ui/FlatpakPermissions.qml:144
 #, kde-format
 msgctxt "@info accessible.description for list"
 msgid "ID %1"
-msgstr ""
+msgstr "ID %1"
 
 #: ui/FlatpakPermissions.qml:186
-#, fuzzy, kde-format
-#| msgid "Hide advanced permissions"
+#, kde-format
 msgctxt "@action:button in section header"
 msgid "Hide advanced permissions"
 msgstr "ਤਕਨੀਕੀ ਇਜਾਜ਼ਤਾਂ ਓਹਲੇ ਕਰੋ"
 
 #: ui/FlatpakPermissions.qml:186
-#, fuzzy, kde-format
-#| msgid "Show advanced permissions"
+#, kde-format
 msgctxt "@action:button in section header"
 msgid "Show advanced permissions"
 msgstr "ਤਕਨੀਕੀ ਇਜਾਜ਼ਤਾਂ ਵੇਖਾਓ"
 
 #: ui/FlatpakPermissions.qml:198
-#, fuzzy, kde-format
-#| msgid "Add New"
+#, kde-format
 msgctxt "@action:button in section header"
 msgid "Add New…"
-msgstr "ਨਵੀ ਜੋੜੋ"
+msgstr "ਨਵਾਂ ਜੋੜੋ…"
 
 #: ui/FlatpakPermissions.qml:199
 #, kde-format
 msgctxt "action:button accessible"
 msgid "Add New File System Permission"
-msgstr ""
+msgstr "ਨਵੀ ਫਾਇਲ ਸਿਸਟਮ ਇਜਾਜ਼ਤ ਨੂੰ ਜੋੜੋ"
 
 #: ui/main.qml:91
 #, kde-format
@@ -417,19 +397,19 @@ msgstr ""
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Manage Flatpak Settings"
-msgstr ""
+msgstr "ਫਲੈਟਪੈਕ ਸੈਟਿੰਗਾਂ ਦਾ ਇੰਤਜ਼ਾਮ"
 
 #: ui/Permissions.qml:61
 #, kde-format
 msgctxt "@label:group"
 msgid "General:"
-msgstr ""
+msgstr "ਆਮ:"
 
 #: ui/Permissions.qml:65
 #, kde-format
 msgctxt "@option:check"
 msgid "Send notifications"
-msgstr ""
+msgstr "ਨੋਟੀਫਿਕੇਸ਼ਨ ਭੇਜੋ"
 
 #: ui/Permissions.qml:82
 #, kde-format
@@ -461,75 +441,74 @@ msgstr ""
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Take screenshots:"
-msgstr ""
+msgstr "ਸਕਰੀਨਸ਼ਾਟ ਲਵੋ:"
 
 #: ui/Permissions.qml:150 ui/Permissions.qml:172 ui/Permissions.qml:193
 #: ui/Permissions.qml:225
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Ask Once"
-msgstr ""
+msgstr "ਇੱਕ ਵਾਰ ਪੁੱਛੋ"
 
 #: ui/Permissions.qml:151 ui/Permissions.qml:173 ui/Permissions.qml:226
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Deny"
-msgstr ""
+msgstr "ਇਨਕਾਰ"
 
 #: ui/Permissions.qml:152 ui/Permissions.qml:174 ui/Permissions.qml:227
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Allow"
-msgstr ""
+msgstr "ਮਨਜ਼ੂਰ"
 
 #: ui/Permissions.qml:153 ui/Permissions.qml:175 ui/Permissions.qml:228
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Always Ask"
-msgstr ""
+msgstr "ਹਮੇਸ਼ਾ ਪੁੱਛੋ"
 
 #: ui/Permissions.qml:162
-#, fuzzy, kde-format
-#| msgid "Smart Card Access"
+#, kde-format
 msgctxt "@title:group"
 msgid "Camera access:"
-msgstr "ਸਮਾਰਟ ਕਾਰਡ ਪਹੁੰਚ"
+msgstr "ਕੈਮਰਾ ਪਹੁੰਚ:"
 
 #: ui/Permissions.qml:184
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Location accuracy:"
-msgstr ""
+msgstr "ਟਿਕਾਣਾ ਸਟੀਕਤਾ:"
 
 #: ui/Permissions.qml:195
 #, kde-format
 msgctxt "@item:inlistbox location accuracy"
 msgid "Deny"
-msgstr ""
+msgstr "ਇਨਕਾਰ"
 
 #: ui/Permissions.qml:196
 #, kde-format
 msgctxt "@item:inlistbox location accuracy"
 msgid "Country"
-msgstr ""
+msgstr "ਦੇਸ਼"
 
 #: ui/Permissions.qml:197
 #, kde-format
 msgctxt "@item:inlistbox location accuracy"
 msgid "City"
-msgstr ""
+msgstr "ਸ਼ਹਿਰ"
 
 #: ui/Permissions.qml:198
 #, kde-format
 msgctxt "@item:inlistbox location accuracy"
 msgid "Neighborhood"
-msgstr ""
+msgstr "ਆਂਢ-ਗੁਆਂਢ"
 
 #: ui/Permissions.qml:199
 #, kde-format
 msgctxt "@item:inlistbox location accuracy"
 msgid "Street"
-msgstr ""
+msgstr "ਸੜਕ"
 
 #: ui/Permissions.qml:200
 #, kde-format
@@ -547,7 +526,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Screen sharing:"
-msgstr ""
+msgstr "ਸਕਰੀਨ ਸਾਂਝਾ ਕਰੋ:"
 
 #: ui/Permissions.qml:244 ui/Permissions.qml:258 ui/Permissions.qml:288
 #, kde-format
@@ -581,7 +560,7 @@ msgctxt ""
 "@label 'Remote control' like in xdg-desktop-portal-kde remotedesktopdialog."
 "cpp"
 msgid " Remote control:"
-msgstr ""
+msgstr " ਰਿਮੋਟ ਕੰਟਰੋਲ:"
 
 #: ui/Permissions.qml:273
 #, kde-format
@@ -594,19 +573,19 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window %1 is the name of the application"
 msgid "%1 – Remote Desktop Sessions"
-msgstr ""
+msgstr "%1 – ਰਿਮੋਟ ਡੈਸਕਟਾਪ ਸ਼ੈਸਨ"
 
 #: ui/SessionList.qml:49
 #, kde-format
 msgctxt "@action:button"
 msgid "Revoke"
-msgstr ""
+msgstr "ਮਨਸੂਖ"
 
 #: ui/SessionList.qml:60
 #, kde-format
 msgctxt "@action:button revoke all screencasting/screen sharing sessions"
 msgid "Revoke All"
-msgstr ""
+msgstr "ਸਭ ਮਨਸੂਖ ਕਰੋ"
 
 #: ui/TextPromptDialog.qml:21
 #, kde-format
