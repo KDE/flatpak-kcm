@@ -1,0 +1,625 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_app-permissions\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-02 07:09+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: autotests/flatpakpermissiontest.cpp:615
+#: autotests/flatpakpermissiontest.cpp:821 flatpakpermission.cpp:404
+#, kde-format
+msgid "None"
+msgstr "Yöq"
+
+#: autotests/flatpakpermissiontest.cpp:616
+#: autotests/flatpakpermissiontest.cpp:824 flatpakpermission.cpp:405
+#, kde-format
+msgid "see"
+msgstr "köriş"
+
+#: autotests/flatpakpermissiontest.cpp:617
+#: autotests/flatpakpermissiontest.cpp:822 flatpakpermission.cpp:406
+#, kde-format
+msgid "talk"
+msgstr "gaplaşiş"
+
+#: autotests/flatpakpermissiontest.cpp:618
+#: autotests/flatpakpermissiontest.cpp:823 flatpakpermission.cpp:407
+#, kde-format
+msgid "own"
+msgstr "egalik qiliş"
+
+#: autotests/flatpakpermissiontest.cpp:811 flatpakpermission.cpp:395
+#, kde-format
+msgid "OFF"
+msgstr "ÖÇIRILGAN"
+
+#: autotests/flatpakpermissiontest.cpp:812 flatpakpermission.cpp:393
+#, kde-format
+msgid "read/write"
+msgstr "öqiş/yoziş"
+
+#: autotests/flatpakpermissiontest.cpp:813 flatpakpermission.cpp:392
+#, kde-format
+msgid "read-only"
+msgstr "faqat öqiş"
+
+#: autotests/flatpakpermissiontest.cpp:814 flatpakpermission.cpp:394
+#, kde-format
+msgid "create"
+msgstr "yaratiş"
+
+#: flatpakpermission.cpp:823
+#, kde-format
+msgid "Internet connection"
+msgstr "Internetga ulaniş"
+
+#: flatpakpermission.cpp:824
+#, kde-format
+msgid "Inter-process communication"
+msgstr "Jarayonlararo aloqa"
+
+#: flatpakpermission.cpp:830
+#, kde-format
+msgid "X11 windowing system"
+msgstr "X11 oyna tizimi"
+
+#: flatpakpermission.cpp:831
+#, kde-format
+msgid "Wayland windowing system"
+msgstr "Wayland oyna tizimi"
+
+#: flatpakpermission.cpp:832
+#, kde-format
+msgid "Fallback to X11 windowing system"
+msgstr "X11 oyna tizimiga qaytiş"
+
+#: flatpakpermission.cpp:833
+#, kde-format
+msgid "Pulseaudio sound server"
+msgstr "Pulseaudio ovoz serveri"
+
+#: flatpakpermission.cpp:834
+#, kde-format
+msgid "Session bus access"
+msgstr "Seans şinasiga kiriş"
+
+#: flatpakpermission.cpp:835
+#, kde-format
+msgid "System bus access"
+msgstr "Tizim şinasiga kiriş"
+
+#: flatpakpermission.cpp:836
+#, kde-format
+msgid "Remote login access"
+msgstr "Masofadan kiriş ruxsati"
+
+#: flatpakpermission.cpp:837
+#, kde-format
+msgid "Smart card access"
+msgstr "Smart-kartaga kiriş"
+
+#: flatpakpermission.cpp:838
+#, kde-format
+msgid "Print system access"
+msgstr "Çop etiş tizimiga kiriş"
+
+#: flatpakpermission.cpp:844
+#, kde-format
+msgid "Kernel-based Virtual Machine access"
+msgstr "Yadroga asoslangan virtual maşinaga (KVM) kiriş"
+
+#: flatpakpermission.cpp:845
+#, kde-format
+msgid "Direct graphic rendering"
+msgstr "Töğridan-töğri grafik renderlaş"
+
+#: flatpakpermission.cpp:846
+#, kde-format
+msgid "Host dev/shm"
+msgstr "Xost dev/shm"
+
+#: flatpakpermission.cpp:847
+#, kde-format
+msgid "Device access"
+msgstr "Qurilmaga kiriş"
+
+#: flatpakpermission.cpp:853
+#, kde-format
+msgid "System calls by development tools"
+msgstr "Işlab çiqariş vositalarining tizim çağiruvlari"
+
+#: flatpakpermission.cpp:854
+#, kde-format
+msgid "Run multiarch/multilib binaries"
+msgstr "Multiarch/multilib ikkilik fayllarni işga tuşiriş"
+
+#: flatpakpermission.cpp:855
+#, kde-format
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: flatpakpermission.cpp:856
+#, kde-format
+msgid "Canbus socket access"
+msgstr "Canbus soketiga kiriş"
+
+#: flatpakpermission.cpp:859
+#, kde-format
+msgid "Share dev/shm across all instances of an app per user ID"
+msgstr ""
+"Har bir foydalanuvçi ID si uçun ilovaning barça nusxalari orasida dev/shm ni "
+"ulaşiş"
+
+#: flatpakpermission.cpp:917
+#, kde-format
+msgid "All user files"
+msgstr "Barça foydalanuvçi fayllari"
+
+#: flatpakpermission.cpp:918
+#, kde-format
+msgid "All system files"
+msgstr "Barça tizim fayllari"
+
+#: flatpakpermission.cpp:919
+#, kde-format
+msgid "All system libraries, executables and binaries"
+msgstr "Barça tizim kutubxonalari, bajariladigan va ikkilik fayllar"
+
+#: flatpakpermission.cpp:920
+#, kde-format
+msgid "All system configurations"
+msgstr "Barça tizim konfiguratsiyalari"
+
+#: flatpakpermission.cpp:1299
+#, kde-format
+msgid "Basic Permissions"
+msgstr "Asosiy ruxsatlar"
+
+#: flatpakpermission.cpp:1301
+#, kde-format
+msgid "Filesystem Access"
+msgstr "Fayl tizimiga kiriş"
+
+#: flatpakpermission.cpp:1303
+#, kde-format
+msgid "Advanced Permissions"
+msgstr "Kengaytirilgan ruxsatlar"
+
+#: flatpakpermission.cpp:1305
+#, kde-format
+msgid "Subsystems Shared"
+msgstr "Ulaşilgan quyi tizimlar"
+
+#: flatpakpermission.cpp:1307
+#, kde-format
+msgid "Sockets"
+msgstr "Soketlar"
+
+#: flatpakpermission.cpp:1309
+#, kde-format
+msgid "Device Access"
+msgstr "Qurilmalarga kiriş"
+
+#: flatpakpermission.cpp:1311
+#, kde-format
+msgid "Features Allowed"
+msgstr "Ruxsat etilgan funksiyalar"
+
+#: flatpakpermission.cpp:1313
+#, kde-format
+msgid "Session Bus Policy"
+msgstr "Seans şinasi siyosati"
+
+#: flatpakpermission.cpp:1315
+#, kde-format
+msgid "System Bus Policy"
+msgstr "Tizim şinasi siyosati"
+
+#: flatpakpermission.cpp:1317
+#, kde-format
+msgid "Environment"
+msgstr "Muhit"
+
+#: flatpakpermission.cpp:1334
+#, kde-format
+msgid "Add a new filesystem path"
+msgstr "Yangi fayl tizimi yölini qöşiş"
+
+#: flatpakpermission.cpp:1336
+#, kde-format
+msgid "Add a new session bus"
+msgstr "Yangi seans şinasini qöşiş"
+
+#: flatpakpermission.cpp:1338
+#, kde-format
+msgid "Add a new system bus"
+msgstr "Yangi tizim şinasini qöşiş"
+
+#: flatpakpermission.cpp:1340
+#, kde-format
+msgid "Add a new environment variable"
+msgstr "Yangi muhit özgaruvçisini qöşiş"
+
+#: restoredatamodel.cpp:153
+#, kde-format
+msgctxt "not an action but the ability to do so"
+msgid "Record the Screen"
+msgstr "Ekranni yozib oliş"
+
+#: restoredatamodel.cpp:156 restoredatamodel.cpp:262
+#, kde-format
+msgctxt "not an action but the ability to do so"
+msgid "Control the Clipboard"
+msgstr "Almaşiş buferini boşqariş"
+
+#: restoredatamodel.cpp:162 restoredatamodel.cpp:268
+#, kde-format
+msgctxt "Part of a list of things"
+msgid "Keyboard"
+msgstr "Klaviatura"
+
+#: restoredatamodel.cpp:165 restoredatamodel.cpp:271
+#, kde-format
+msgctxt "Part of a list of things"
+msgid "Mouse"
+msgstr "Siçqonça"
+
+#: restoredatamodel.cpp:168 restoredatamodel.cpp:274
+#, kde-format
+msgctxt "Part of a list of things"
+msgid "Touchscreen"
+msgstr "Sensorli ekran"
+
+#: restoredatamodel.cpp:171
+#, kde-format
+msgctxt "%1 is a list of things formed from above"
+msgid "Control %1"
+msgstr "%1 ni boşqariş"
+
+#: restoredatamodel.cpp:210
+#, kde-format
+msgctxt "%1 is the title of a window, %2 the name of an application"
+msgid "Window \"%1\" of %2"
+msgstr "%2 ning «%1» oynasi"
+
+#: restoredatamodel.cpp:214
+#, kde-format
+msgid "Region at (%1,%2) with size %3x%4"
+msgstr "(%1,%2) koordinatasidagi %3x%4 ölçamli hudud"
+
+#: restoredatamodel.cpp:224
+#, kde-format
+msgid "Virtual Screen"
+msgstr "Virtual ekran"
+
+#: restoredatamodel.cpp:228
+#, kde-format
+msgid "The entire Workspace"
+msgstr "Butun iş maydoni"
+
+#: restoredatamodel.cpp:247
+#, kde-format
+msgctxt "%1 is the position of the screen"
+msgid "A disconnected Screen at %1"
+msgstr "%1 dagi uzilgan ekran"
+
+#: restoredatamodel.cpp:277
+#, kde-format
+msgctxt "%1 is a list of things formed from above"
+msgid "Capture input from: %1"
+msgstr "Kiritişni şu yerdan oliş: %1"
+
+#: ui/AddEnvironmentVariableDialog.qml:18
+#, kde-format
+msgid "Set Environment Variable"
+msgstr "Muhit özgaruvçisini örnatiş"
+
+#: ui/AddEnvironmentVariableDialog.qml:34
+#, kde-format
+msgctxt "@label:textbox name of environment variable"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: ui/AddEnvironmentVariableDialog.qml:45
+#, kde-format
+msgctxt "@label:textbox value of environment variable"
+msgid "Value:"
+msgstr "Qiymati:"
+
+#: ui/ApplyOrDiscardDialog.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Apply Permissions"
+msgstr "Ruxsatlarni qöllaş"
+
+#: ui/ApplyOrDiscardDialog.qml:22
+#, kde-format
+msgctxt "@info dialog main text"
+msgid ""
+"The permissions of application %1 have been changed. Do you want to apply "
+"these changes or discard them?"
+msgstr ""
+"%1 ilovasining ruxsatlari özgartirildi. Uşbu özgartirişlarni qöllaysizmi "
+"yoki bekor qilasizmi?"
+
+#: ui/FlatpakPermissions.qml:23
+#, kde-format
+msgctxt "@title:window %1 is the name of the application"
+msgid "%1 – Flatpak Settings"
+msgstr "%1 – Flatpak sozlamalari"
+
+#: ui/FlatpakPermissions.qml:144
+#, kde-format
+msgctxt "@info accessible.description for list"
+msgid "ID %1"
+msgstr "ID %1"
+
+#: ui/FlatpakPermissions.qml:186
+#, kde-format
+msgctxt "@action:button in section header"
+msgid "Hide advanced permissions"
+msgstr "Kengaytirilgan ruxsatlarni yaşiriş"
+
+#: ui/FlatpakPermissions.qml:186
+#, kde-format
+msgctxt "@action:button in section header"
+msgid "Show advanced permissions"
+msgstr "Kengaytirilgan ruxsatlarni körsatiş"
+
+#: ui/FlatpakPermissions.qml:198
+#, kde-format
+msgctxt "@action:button in section header"
+msgid "Add New…"
+msgstr "Yangi qöşiş…"
+
+#: ui/FlatpakPermissions.qml:199
+#, kde-format
+msgctxt "action:button accessible"
+msgid "Add New File System Permission"
+msgstr "Yangi fayl tizimi ruxsatini qöşiş"
+
+#: ui/main.qml:91
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select an application from the list to view its permissions here"
+msgstr "Ruxsatlarini şu yerda köriş uçun röyxatdan ilovani tanlang"
+
+#: ui/Permissions.qml:28
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Manage Flatpak Settings"
+msgstr "Flatpak sozlamalarini boşqariş"
+
+#: ui/Permissions.qml:61
+#, kde-format
+msgctxt "@label:group"
+msgid "General:"
+msgstr "Umumiy:"
+
+#: ui/Permissions.qml:65
+#, kde-format
+msgctxt "@option:check"
+msgid "Send notifications"
+msgstr "Bildirişnomalar yuboriş"
+
+#: ui/Permissions.qml:82
+#, kde-format
+msgctxt "@option:check"
+msgid "Block automatic sleep and screen locking"
+msgstr "Avtomatik uyqu va ekran qulflanişini bloklaş"
+
+#: ui/Permissions.qml:107
+#, kde-format
+msgctxt "@option:check"
+msgid "Activate game mode"
+msgstr "Öyin rejimini faollaştiriş"
+
+#: ui/Permissions.qml:118
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Allows the application to activate game mode if you are using it on your "
+"system."
+msgstr ""
+"Agar tizimingizda işlatayotgan bölsangiz, ilovaga öyin rejimini "
+"faollaştirişga ruxsat beradi."
+
+#: ui/Permissions.qml:127
+#, kde-format
+msgctxt "@option:check"
+msgid "Gain higher process priority"
+msgstr "Yuqoriroq jarayon ustuvorligini oliş"
+
+#: ui/Permissions.qml:141
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Take screenshots:"
+msgstr "Skrinşot oliş:"
+
+#: ui/Permissions.qml:150 ui/Permissions.qml:172 ui/Permissions.qml:195
+#: ui/Permissions.qml:227
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Ask Once"
+msgstr "Bir marta söraş"
+
+#: ui/Permissions.qml:151 ui/Permissions.qml:173 ui/Permissions.qml:228
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Deny"
+msgstr "Rad etiş"
+
+#: ui/Permissions.qml:152 ui/Permissions.qml:174 ui/Permissions.qml:229
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: ui/Permissions.qml:153 ui/Permissions.qml:230
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Always Ask"
+msgstr "Har doim söraş"
+
+#: ui/Permissions.qml:162
+#, kde-format
+msgctxt "@title:group"
+msgid "Camera access:"
+msgstr "Kameraga kiriş:"
+
+#: ui/Permissions.qml:186
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Location accuracy:"
+msgstr "Joylaşuv aniqligi:"
+
+#: ui/Permissions.qml:197
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Deny"
+msgstr "Rad etiş"
+
+#: ui/Permissions.qml:198
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Country"
+msgstr "Mamlakat"
+
+#: ui/Permissions.qml:199
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "City"
+msgstr "Şahar"
+
+#: ui/Permissions.qml:200
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Neighborhood"
+msgstr "Mahalla"
+
+#: ui/Permissions.qml:201
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Street"
+msgstr "Köça"
+
+#: ui/Permissions.qml:202
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Exact"
+msgstr "Aniq"
+
+#: ui/Permissions.qml:217
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Set desktop and lock screen background:"
+msgstr "Iş stoli va qulf ekrani orqa fonini örnatiş:"
+
+#: ui/Permissions.qml:242
+#, kde-format
+msgctxt "@label"
+msgid "Screen sharing:"
+msgstr "Ekranni ulaşiş:"
+
+#: ui/Permissions.qml:246 ui/Permissions.qml:260 ui/Permissions.qml:290
+#, kde-format
+msgctxt "@action:button"
+msgid "Manage %1 Session"
+msgid_plural "Manage %1 Sessions"
+msgstr[0] "%1 ta seansni boşqariş"
+msgstr[1] "%1 ta seansni boşqariş"
+
+#: ui/Permissions.qml:247
+#, kde-format
+msgctxt "@title:window %1 is the name of the application"
+msgid "%1 – Screencast Sessions"
+msgstr "%1 – Ekran translyatsiyasi seanslari"
+
+#: ui/Permissions.qml:256
+#, kde-format
+msgctxt "@label"
+msgid "Capture pointer & keyboard input:"
+msgstr "Körsatkiç va klaviatura kiritişini oliş:"
+
+#: ui/Permissions.qml:261
+#, kde-format
+msgctxt "@title:window %1 is the name of the application"
+msgid "%1 – Input Capture Sessions"
+msgstr "%1 – Kiritişni oliş seanslari"
+
+#: ui/Permissions.qml:271
+#, kde-format
+msgctxt ""
+"@label 'Remote control' like in xdg-desktop-portal-kde remotedesktopdialog."
+"cpp"
+msgid " Remote control:"
+msgstr " Masofadan boşqariş:"
+
+#: ui/Permissions.qml:275
+#, kde-format
+msgctxt "@option:check"
+msgid ""
+"Control pointer & keyboard, and share screen with other apps without asking"
+msgstr ""
+"Söramasdan körsatkiç va klaviaturani boşqariş hamda ekranni boşqa ilovalar "
+"bilan ulaşiş"
+
+#: ui/Permissions.qml:291
+#, kde-format
+msgctxt "@title:window %1 is the name of the application"
+msgid "%1 – Remote Desktop Sessions"
+msgstr "%1 – Masofaviy iş stoli seanslari"
+
+#: ui/SessionList.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Revoke"
+msgstr "Qaytarib oliş"
+
+#: ui/SessionList.qml:60
+#, kde-format
+msgctxt "@action:button revoke all screencasting/screen sharing sessions"
+msgid "Revoke All"
+msgstr "Barçasini qaytarib oliş"
+
+#: ui/TextPromptDialog.qml:21
+#, kde-format
+msgid "Add Filesystem Path Permission"
+msgstr "Fayl tizimi yöli ruxsatini qöşiş"
+
+#: ui/TextPromptDialog.qml:22
+#, kde-format
+msgid "Add Session Bus Permission"
+msgstr "Seans şinasi ruxsatini qöşiş"
+
+#: ui/TextPromptDialog.qml:23
+#, kde-format
+msgid "Add System Bus Permission"
+msgstr "Tizim şinasi ruxsatini qöşiş"
+
+#: ui/TextPromptDialog.qml:38
+#, kde-format
+msgid "Enter filesystem path:"
+msgstr "Fayl tizimi yölini kiriting:"
+
+#: ui/TextPromptDialog.qml:39
+#, kde-format
+msgid "Enter session bus name:"
+msgstr "Seans şinasi nomini kiriting:"
+
+#: ui/TextPromptDialog.qml:40
+#, kde-format
+msgid "Enter system bus name:"
+msgstr "Tizim şinasi nomini kiriting:"
