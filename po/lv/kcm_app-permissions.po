@@ -41,7 +41,7 @@ msgstr "runāt"
 #: autotests/flatpakpermissiontest.cpp:823 flatpakpermission.cpp:407
 #, kde-format
 msgid "own"
-msgstr "pašas"
+msgstr "piederēt"
 
 #: autotests/flatpakpermissiontest.cpp:811 flatpakpermission.cpp:395
 #, kde-format
@@ -131,7 +131,7 @@ msgstr "Tiešā grafikas renderēšana"
 #: flatpakpermission.cpp:846
 #, kde-format
 msgid "Host dev/shm"
-msgstr "Būt „dev/shm“ resursam"
+msgstr "Resursdatora „dev/shm“"
 
 #: flatpakpermission.cpp:847
 #, kde-format
@@ -161,7 +161,8 @@ msgstr "Piekļuve CAN kopnes ligzdai"
 #: flatpakpermission.cpp:859
 #, kde-format
 msgid "Share dev/shm across all instances of an app per user ID"
-msgstr "Dalīties ar „dev/shm“ visās programmas instancēs pēc lietotāja ID"
+msgstr ""
+"Koplietot „dev/shm“ starp visām programmas instancēm vienam lietotāja ID"
 
 #: flatpakpermission.cpp:917
 #, kde-format
@@ -201,7 +202,7 @@ msgstr "Papildu atļaujas"
 #: flatpakpermission.cpp:1305
 #, kde-format
 msgid "Subsystems Shared"
-msgstr "Dalīta apakšsistēma"
+msgstr "Kopīgotās apakšsistēmas"
 
 #: flatpakpermission.cpp:1307
 #, kde-format
@@ -337,7 +338,7 @@ msgstr "Nosaukums:"
 #, kde-format
 msgctxt "@label:textbox value of environment variable"
 msgid "Value:"
-msgstr "Mainīgais:"
+msgstr "Vērtība:"
 
 #: ui/ApplyOrDiscardDialog.qml:21
 #, kde-format
@@ -433,7 +434,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Allows the application to activate game mode if you are using it on your "
 "system."
-msgstr "Ļauj programmai ieslēgt spēļu režīmu, ja sistēmā tādu izmantojat"
+msgstr "Ļauj programmai ieslēgt spēļu režīmu, ja sistēmā tādu izmantojat."
 
 #: ui/Permissions.qml:127
 #, kde-format
@@ -565,7 +566,7 @@ msgctxt ""
 "@label 'Remote control' like in xdg-desktop-portal-kde remotedesktopdialog."
 "cpp"
 msgid " Remote control:"
-msgstr " Attālā pārvaldība:"
+msgstr " Attālā vadība:"
 
 #: ui/Permissions.qml:275
 #, kde-format
@@ -580,7 +581,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window %1 is the name of the application"
 msgid "%1 – Remote Desktop Sessions"
-msgstr "%1 — attālas darbvirsmas sesijas"
+msgstr "%1 — attālās darbvirsmas sesijas"
 
 #: ui/SessionList.qml:49
 #, kde-format
