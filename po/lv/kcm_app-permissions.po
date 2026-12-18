@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasūns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: flatpak-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-02 07:09+0000\n"
-"PO-Revision-Date: 2026-11-03 15:20+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -106,7 +107,7 @@ msgstr "Piekļuve sistēmas kopnei"
 #: flatpakpermission.cpp:836
 #, kde-format
 msgid "Remote login access"
-msgstr "Attālinātas ierakstīšanās piekļuve"
+msgstr "Attālās pieteikšanās piekļuve"
 
 #: flatpakpermission.cpp:837
 #, kde-format
@@ -344,7 +345,7 @@ msgstr "Vērtība:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Apply Permissions"
-msgstr "Pielietot atļaujas"
+msgstr "Lietot atļaujas"
 
 #: ui/ApplyOrDiscardDialog.qml:22
 #, kde-format
@@ -353,8 +354,8 @@ msgid ""
 "The permissions of application %1 have been changed. Do you want to apply "
 "these changes or discard them?"
 msgstr ""
-"Programmas „%1“ atļaujas ir izmainītas. Vai vēlaties pielietot šīs izmaiņas "
-"vai tās izmest?"
+"Programmas „%1“ atļaujas ir izmainītas. Vai vēlaties lietot šīs izmaiņas vai "
+"tās izmest?"
 
 #: ui/FlatpakPermissions.qml:23
 #, kde-format
@@ -408,7 +409,7 @@ msgstr "Pārvaldīt „Flatpak“ iestatījumus"
 #, kde-format
 msgctxt "@label:group"
 msgid "General:"
-msgstr "Pamata:"
+msgstr "Vispārīgi:"
 
 #: ui/Permissions.qml:65
 #, kde-format
@@ -420,7 +421,7 @@ msgstr "Sūtīt paziņojumus"
 #, kde-format
 msgctxt "@option:check"
 msgid "Block automatic sleep and screen locking"
-msgstr "Bloķēt automātisko iesnaudināšanu un ekrāna bloķēšanu"
+msgstr "Bloķēt automātisko iesnaudināšanu un ekrāna slēgšanu"
 
 #: ui/Permissions.qml:107
 #, kde-format
@@ -525,7 +526,7 @@ msgstr "Precīza"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Set desktop and lock screen background:"
-msgstr "Iestatīt darbvirsmas un bloķēšanas ekrāna tapeti:"
+msgstr "Iestatīt darbvirsmas un slēgšanas ekrāna fonu:"
 
 #: ui/Permissions.qml:242
 #, kde-format
