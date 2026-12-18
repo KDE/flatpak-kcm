@@ -1,0 +1,626 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the flatpak-kcm package.
+#
+# SPDX-FileCopyrightText: 2026 Mincho Kondarev <mkondarev@yahoo.de>
+msgid ""
+msgstr ""
+"Project-Id-Version: flatpak-kcm\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-15 09:24+0000\n"
+"PO-Revision-Date: 2026-12-17 18:19+0100\n"
+"Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
+"Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#: autotests/flatpakpermissiontest.cpp:615
+#: autotests/flatpakpermissiontest.cpp:821 flatpakpermission.cpp:404
+#, kde-format
+msgid "None"
+msgstr "Без"
+
+#: autotests/flatpakpermissiontest.cpp:616
+#: autotests/flatpakpermissiontest.cpp:824 flatpakpermission.cpp:405
+#, kde-format
+msgid "see"
+msgstr "преглед"
+
+#: autotests/flatpakpermissiontest.cpp:617
+#: autotests/flatpakpermissiontest.cpp:822 flatpakpermission.cpp:406
+#, kde-format
+msgid "talk"
+msgstr "разговор"
+
+#: autotests/flatpakpermissiontest.cpp:618
+#: autotests/flatpakpermissiontest.cpp:823 flatpakpermission.cpp:407
+#, kde-format
+msgid "own"
+msgstr "собствена"
+
+#: autotests/flatpakpermissiontest.cpp:811 flatpakpermission.cpp:395
+#, kde-format
+msgid "OFF"
+msgstr "ИЗКЛ."
+
+#: autotests/flatpakpermissiontest.cpp:812 flatpakpermission.cpp:393
+#, kde-format
+msgid "read/write"
+msgstr "четене/запис"
+
+#: autotests/flatpakpermissiontest.cpp:813 flatpakpermission.cpp:392
+#, kde-format
+msgid "read-only"
+msgstr "само за четене"
+
+#: autotests/flatpakpermissiontest.cpp:814 flatpakpermission.cpp:394
+#, kde-format
+msgid "create"
+msgstr "създаване"
+
+#: flatpakpermission.cpp:823
+#, kde-format
+msgid "Internet connection"
+msgstr "Интернет връзка"
+
+#: flatpakpermission.cpp:824
+#, kde-format
+msgid "Inter-process communication"
+msgstr "Междупроцесно взаимодействие"
+
+#: flatpakpermission.cpp:830
+#, kde-format
+msgid "X11 windowing system"
+msgstr "Система за прозорци X11"
+
+#: flatpakpermission.cpp:831
+#, kde-format
+msgid "Wayland windowing system"
+msgstr "Система за прозорци Wayland"
+
+#: flatpakpermission.cpp:832
+#, kde-format
+msgid "Fallback to X11 windowing system"
+msgstr "Връщане към система за прозорци X11"
+
+#: flatpakpermission.cpp:833
+#, kde-format
+msgid "Pulseaudio sound server"
+msgstr "Звуков сървър PulseAudio"
+
+#: flatpakpermission.cpp:834
+#, kde-format
+msgid "Session bus access"
+msgstr "Достъп до сесийната bus шина"
+
+#: flatpakpermission.cpp:835
+#, kde-format
+msgid "System bus access"
+msgstr "Достъп до системната bus шина"
+
+#: flatpakpermission.cpp:836
+#, kde-format
+msgid "Remote login access"
+msgstr "Достъп за отдалечен вход"
+
+#: flatpakpermission.cpp:837
+#, kde-format
+msgid "Smart card access"
+msgstr "Достъп до смарт карта"
+
+#: flatpakpermission.cpp:838
+#, kde-format
+msgid "Print system access"
+msgstr "Достъп до системата за печат"
+
+#: flatpakpermission.cpp:844
+#, kde-format
+msgid "Kernel-based Virtual Machine access"
+msgstr "Достъп до виртуална машина на базата на ядрото (KVM)"
+
+#: flatpakpermission.cpp:845
+#, kde-format
+msgid "Direct graphic rendering"
+msgstr "Директно графично рендиране"
+
+#: flatpakpermission.cpp:846
+#, kde-format
+msgid "Host dev/shm"
+msgstr "dev/shm на хоста"
+
+#: flatpakpermission.cpp:847
+#, kde-format
+msgid "Device access"
+msgstr "Достъп до устройства"
+
+#: flatpakpermission.cpp:853
+#, kde-format
+msgid "System calls by development tools"
+msgstr "Системни извиквания от инструменти за разработка"
+
+#: flatpakpermission.cpp:854
+#, kde-format
+msgid "Run multiarch/multilib binaries"
+msgstr "Стартиране на multiarch/multilib бинарни файлове"
+
+#: flatpakpermission.cpp:855
+#, kde-format
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: flatpakpermission.cpp:856
+#, kde-format
+msgid "Canbus socket access"
+msgstr "Достъп до сокет Canbus"
+
+#: flatpakpermission.cpp:859
+#, kde-format
+msgid "Share dev/shm across all instances of an app per user ID"
+msgstr ""
+"Споделяне на dev/shm между всички екземпляри на приложение за потребителски "
+"идентификатор"
+
+#: flatpakpermission.cpp:917
+#, kde-format
+msgid "All user files"
+msgstr "Всички потребителски файлове"
+
+#: flatpakpermission.cpp:918
+#, kde-format
+msgid "All system files"
+msgstr "Всички системни файлове"
+
+#: flatpakpermission.cpp:919
+#, kde-format
+msgid "All system libraries, executables and binaries"
+msgstr "Всички системни библиотеки, изпълними файлове и бинарни файлове"
+
+#: flatpakpermission.cpp:920
+#, kde-format
+msgid "All system configurations"
+msgstr "Всички системни конфигурации"
+
+#: flatpakpermission.cpp:1299
+#, kde-format
+msgid "Basic Permissions"
+msgstr "Основни разрешения"
+
+#: flatpakpermission.cpp:1301
+#, kde-format
+msgid "Filesystem Access"
+msgstr "Достъп до файловата система"
+
+#: flatpakpermission.cpp:1303
+#, kde-format
+msgid "Advanced Permissions"
+msgstr "Разширени разрешения"
+
+#: flatpakpermission.cpp:1305
+#, kde-format
+msgid "Subsystems Shared"
+msgstr "Споделени подсистеми"
+
+#: flatpakpermission.cpp:1307
+#, kde-format
+msgid "Sockets"
+msgstr "Сокети"
+
+#: flatpakpermission.cpp:1309
+#, kde-format
+msgid "Device Access"
+msgstr "Достъп до устройства"
+
+#: flatpakpermission.cpp:1311
+#, kde-format
+msgid "Features Allowed"
+msgstr "Разрешени функции"
+
+#: flatpakpermission.cpp:1313
+#, kde-format
+msgid "Session Bus Policy"
+msgstr "Политика за сесийната bus шина"
+
+#: flatpakpermission.cpp:1315
+#, kde-format
+msgid "System Bus Policy"
+msgstr "Политика на системната bus шина"
+
+#: flatpakpermission.cpp:1317
+#, kde-format
+msgid "Environment"
+msgstr "Среда"
+
+#: flatpakpermission.cpp:1334
+#, kde-format
+msgid "Add a new filesystem path"
+msgstr "Добавяне на нов път във файловата система"
+
+#: flatpakpermission.cpp:1336
+#, kde-format
+msgid "Add a new session bus"
+msgstr "Добавяне на нова сесийна bus шина"
+
+#: flatpakpermission.cpp:1338
+#, kde-format
+msgid "Add a new system bus"
+msgstr "Добавяне на нова системна bus шина"
+
+#: flatpakpermission.cpp:1340
+#, kde-format
+msgid "Add a new environment variable"
+msgstr "Добавяне на нова променлива на средата"
+
+#: restoredatamodel.cpp:153
+#, kde-format
+msgctxt "not an action but the ability to do so"
+msgid "Record the Screen"
+msgstr "Записване на екрана"
+
+#: restoredatamodel.cpp:156 restoredatamodel.cpp:262
+#, kde-format
+msgctxt "not an action but the ability to do so"
+msgid "Control the Clipboard"
+msgstr "Контрол на клипборда"
+
+#: restoredatamodel.cpp:162 restoredatamodel.cpp:268
+#, kde-format
+msgctxt "Part of a list of things"
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+#: restoredatamodel.cpp:165 restoredatamodel.cpp:271
+#, kde-format
+msgctxt "Part of a list of things"
+msgid "Mouse"
+msgstr "Мишка"
+
+#: restoredatamodel.cpp:168 restoredatamodel.cpp:274
+#, kde-format
+msgctxt "Part of a list of things"
+msgid "Touchscreen"
+msgstr "Сензорен екран"
+
+#: restoredatamodel.cpp:171
+#, kde-format
+msgctxt "%1 is a list of things formed from above"
+msgid "Control %1"
+msgstr "Управление на %1"
+
+#: restoredatamodel.cpp:210
+#, kde-format
+msgctxt "%1 is the title of a window, %2 the name of an application"
+msgid "Window \"%1\" of %2"
+msgstr "Прозорец „%1“ на %2"
+
+#: restoredatamodel.cpp:214
+#, kde-format
+msgid "Region at (%1,%2) with size %3x%4"
+msgstr "Област при (%1,%2) с размер %3x%4"
+
+#: restoredatamodel.cpp:224
+#, kde-format
+msgid "Virtual Screen"
+msgstr "Виртуален екран"
+
+#: restoredatamodel.cpp:228
+#, kde-format
+msgid "The entire Workspace"
+msgstr "Цялото работно пространство"
+
+#: restoredatamodel.cpp:247
+#, kde-format
+msgctxt "%1 is the position of the screen"
+msgid "A disconnected Screen at %1"
+msgstr "Несвързан екран на %1"
+
+#: restoredatamodel.cpp:277
+#, kde-format
+msgctxt "%1 is a list of things formed from above"
+msgid "Capture input from: %1"
+msgstr "Прихващане на входа от: %1"
+
+#: ui/AddEnvironmentVariableDialog.qml:18
+#, kde-format
+msgid "Set Environment Variable"
+msgstr "Задаване на променлива на средата"
+
+#: ui/AddEnvironmentVariableDialog.qml:34
+#, kde-format
+msgctxt "@label:textbox name of environment variable"
+msgid "Name:"
+msgstr "Име:"
+
+#: ui/AddEnvironmentVariableDialog.qml:45
+#, kde-format
+msgctxt "@label:textbox value of environment variable"
+msgid "Value:"
+msgstr "Стойност:"
+
+#: ui/ApplyOrDiscardDialog.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Apply Permissions"
+msgstr "Прилагане на разрешенията"
+
+#: ui/ApplyOrDiscardDialog.qml:22
+#, kde-format
+msgctxt "@info dialog main text"
+msgid ""
+"The permissions of application %1 have been changed. Do you want to apply "
+"these changes or discard them?"
+msgstr ""
+"Разрешенията на приложението %1 бяха променени. Желаете ли прилагане на тези "
+"промени или тяхното отхвърляне?"
+
+#: ui/FlatpakPermissions.qml:23
+#, kde-format
+msgctxt "@title:window %1 is the name of the application"
+msgid "%1 – Flatpak Settings"
+msgstr "%1 – Настройки на Flatpak"
+
+#: ui/FlatpakPermissions.qml:144
+#, kde-format
+msgctxt "@info accessible.description for list"
+msgid "ID %1"
+msgstr "Идентификатор %1"
+
+#: ui/FlatpakPermissions.qml:186
+#, kde-format
+msgctxt "@action:button in section header"
+msgid "Hide advanced permissions"
+msgstr "Скриване на разширени разрешения"
+
+#: ui/FlatpakPermissions.qml:186
+#, kde-format
+msgctxt "@action:button in section header"
+msgid "Show advanced permissions"
+msgstr "Показване на разширени разрешения"
+
+#: ui/FlatpakPermissions.qml:198
+#, kde-format
+msgctxt "@action:button in section header"
+msgid "Add New…"
+msgstr "Добавяне на нови…"
+
+#: ui/FlatpakPermissions.qml:199
+#, kde-format
+msgctxt "action:button accessible"
+msgid "Add New File System Permission"
+msgstr "Добавяне на ново разрешение за файлова система"
+
+#: ui/main.qml:91
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select an application from the list to view its permissions here"
+msgstr "Изберете приложение от списъка за преглед на разрешенията му тук"
+
+#: ui/Permissions.qml:28
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Manage Flatpak Settings"
+msgstr "Управление на настройките на Flatpak"
+
+#: ui/Permissions.qml:61
+#, kde-format
+msgctxt "@label:group"
+msgid "General:"
+msgstr "Общи:"
+
+#: ui/Permissions.qml:65
+#, kde-format
+msgctxt "@option:check"
+msgid "Send notifications"
+msgstr "Изпращане на известия"
+
+#: ui/Permissions.qml:82
+#, kde-format
+msgctxt "@option:check"
+msgid "Block automatic sleep and screen locking"
+msgstr "Блокиране на автоматичното приспиване и заключване на екрана"
+
+#: ui/Permissions.qml:107
+#, kde-format
+msgctxt "@option:check"
+msgid "Activate game mode"
+msgstr "Активиране на режим за игри"
+
+#: ui/Permissions.qml:118
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Allows the application to activate game mode if you are using it on your "
+"system."
+msgstr ""
+"Позволява активиране на режим игри от приложението, ако той се използва в "
+"системата."
+
+#: ui/Permissions.qml:127
+#, kde-format
+msgctxt "@option:check"
+msgid "Gain higher process priority"
+msgstr "Придобиване на по-висок приоритет на процеса"
+
+#: ui/Permissions.qml:141
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Take screenshots:"
+msgstr "Правене на екранни снимки:"
+
+#: ui/Permissions.qml:150 ui/Permissions.qml:172 ui/Permissions.qml:193
+#: ui/Permissions.qml:225
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Ask Once"
+msgstr "Еднократно запитване"
+
+#: ui/Permissions.qml:151 ui/Permissions.qml:173 ui/Permissions.qml:226
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Deny"
+msgstr "Забраняване"
+
+#: ui/Permissions.qml:152 ui/Permissions.qml:174 ui/Permissions.qml:227
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Allow"
+msgstr "Разрешаване"
+
+#: ui/Permissions.qml:153 ui/Permissions.qml:175 ui/Permissions.qml:228
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Always Ask"
+msgstr "Винаги да се пита"
+
+#: ui/Permissions.qml:162
+#, kde-format
+msgctxt "@title:group"
+msgid "Camera access:"
+msgstr "Достъп до камерата:"
+
+#: ui/Permissions.qml:184
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Location accuracy:"
+msgstr "Точност на местоположението:"
+
+#: ui/Permissions.qml:195
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Deny"
+msgstr "Забраняване"
+
+#: ui/Permissions.qml:196
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Country"
+msgstr "Държава"
+
+#: ui/Permissions.qml:197
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "City"
+msgstr "Град"
+
+#: ui/Permissions.qml:198
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Neighborhood"
+msgstr "Съседство"
+
+#: ui/Permissions.qml:199
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Street"
+msgstr "Улица"
+
+#: ui/Permissions.qml:200
+#, kde-format
+msgctxt "@item:inlistbox location accuracy"
+msgid "Exact"
+msgstr "Точно"
+
+#: ui/Permissions.qml:215
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Set desktop and lock screen background:"
+msgstr "Задаване на фон на работния плот и екрана за заключване:"
+
+#: ui/Permissions.qml:240
+#, kde-format
+msgctxt "@label"
+msgid "Screen sharing:"
+msgstr "Споделяне на екран:"
+
+#: ui/Permissions.qml:244 ui/Permissions.qml:258 ui/Permissions.qml:288
+#, kde-format
+msgctxt "@action:button"
+msgid "Manage %1 Session"
+msgid_plural "Manage %1 Sessions"
+msgstr[0] "Управление на %1 сесия"
+msgstr[1] "Управление на %1 сесии"
+
+#: ui/Permissions.qml:245
+#, kde-format
+msgctxt "@title:window %1 is the name of the application"
+msgid "%1 – Screencast Sessions"
+msgstr "%1 – Сесии за запис на екрана"
+
+#: ui/Permissions.qml:254
+#, kde-format
+msgctxt "@label"
+msgid "Capture pointer & keyboard input:"
+msgstr "Прихващане на входа от мишка и клавиатура:"
+
+#: ui/Permissions.qml:259
+#, kde-format
+msgctxt "@title:window %1 is the name of the application"
+msgid "%1 – Input Capture Sessions"
+msgstr "%1 – Сесии за прихващане на входни данни"
+
+#: ui/Permissions.qml:269
+#, kde-format
+msgctxt ""
+"@label 'Remote control' like in xdg-desktop-portal-kde remotedesktopdialog."
+"cpp"
+msgid " Remote control:"
+msgstr " Отдалечен контрол:"
+
+#: ui/Permissions.qml:273
+#, kde-format
+msgctxt "@option:check"
+msgid ""
+"Control pointer & keyboard, and share screen with other apps without asking"
+msgstr ""
+"Контрол на курсора и клавиатурата и споделяне на екрана с други приложения "
+"без запитване"
+
+#: ui/Permissions.qml:289
+#, kde-format
+msgctxt "@title:window %1 is the name of the application"
+msgid "%1 – Remote Desktop Sessions"
+msgstr "%1 – Сесии за отдалечен работен плот"
+
+#: ui/SessionList.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Revoke"
+msgstr "Отменяне на правото"
+
+#: ui/SessionList.qml:60
+#, kde-format
+msgctxt "@action:button revoke all screencasting/screen sharing sessions"
+msgid "Revoke All"
+msgstr "Отменяне на всички права"
+
+#: ui/TextPromptDialog.qml:21
+#, kde-format
+msgid "Add Filesystem Path Permission"
+msgstr "Добавяне на разрешение за път във файловата система"
+
+#: ui/TextPromptDialog.qml:22
+#, kde-format
+msgid "Add Session Bus Permission"
+msgstr "Добавяне на разрешение за сесийната bus шина"
+
+#: ui/TextPromptDialog.qml:23
+#, kde-format
+msgid "Add System Bus Permission"
+msgstr "Добавяне на разрешение за системната bus шина"
+
+#: ui/TextPromptDialog.qml:38
+#, kde-format
+msgid "Enter filesystem path:"
+msgstr "Въвеждане на път до файловата система:"
+
+#: ui/TextPromptDialog.qml:39
+#, kde-format
+msgid "Enter session bus name:"
+msgstr "Въвеждане на име на сесийната bus шина:"
+
+#: ui/TextPromptDialog.qml:40
+#, kde-format
+msgid "Enter system bus name:"
+msgstr "Въвеждане на име на системната шина:"
