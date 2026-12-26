@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: flatpak-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-02 07:09+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -107,7 +107,7 @@ msgstr "Piekļuve sistēmas kopnei"
 #: flatpakpermission.cpp:836
 #, kde-format
 msgid "Remote login access"
-msgstr "Attālās pieteikšanās piekļuve"
+msgstr "Attālās pierakstīšanās piekļuve"
 
 #: flatpakpermission.cpp:837
 #, kde-format
@@ -163,7 +163,7 @@ msgstr "Piekļuve CAN kopnes ligzdai"
 #, kde-format
 msgid "Share dev/shm across all instances of an app per user ID"
 msgstr ""
-"Koplietot „dev/shm“ starp visām programmas instancēm vienam lietotāja ID"
+"Koplietot „dev/shm“ starp visām lietotnes instancēm vienam lietotāja ID"
 
 #: flatpakpermission.cpp:917
 #, kde-format
@@ -354,7 +354,7 @@ msgid ""
 "The permissions of application %1 have been changed. Do you want to apply "
 "these changes or discard them?"
 msgstr ""
-"Programmas „%1“ atļaujas ir izmainītas. Vai vēlaties lietot šīs izmaiņas vai "
+"Lietotnes „%1“ atļaujas ir izmainītas. Vai vēlaties lietot šīs izmaiņas vai "
 "tās izmest?"
 
 #: ui/FlatpakPermissions.qml:23
@@ -397,7 +397,7 @@ msgstr "Pievienot jaunu datņu sistēmas atļauju"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select an application from the list to view its permissions here"
-msgstr "Atlasiet sarakstā programmu, kuras atļaujas vēlaties redzēt"
+msgstr "Atlasiet sarakstā lietotni, kuras atļaujas vēlaties redzēt"
 
 #: ui/Permissions.qml:28
 #, kde-format
@@ -435,7 +435,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Allows the application to activate game mode if you are using it on your "
 "system."
-msgstr "Ļauj programmai ieslēgt spēļu režīmu, ja sistēmā tādu izmantojat."
+msgstr "Ļauj lietotnei ieslēgt spēļu režīmu, ja sistēmā tādu izmantojat."
 
 #: ui/Permissions.qml:127
 #, kde-format
@@ -575,7 +575,7 @@ msgctxt "@option:check"
 msgid ""
 "Control pointer & keyboard, and share screen with other apps without asking"
 msgstr ""
-"Pārvaldīt peles rādītāju un tastatūru un kopīgot ekrānu ar citām programmām "
+"Pārvaldīt peles rādītāju un tastatūru un kopīgot ekrānu ar citām lietotnēm "
 "bez vaicāšanas"
 
 #: ui/Permissions.qml:291
